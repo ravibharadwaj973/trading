@@ -28,7 +28,11 @@ const Page = () => {
         className="w-20 h-14 border-2 p-2.5 border-amber-50"
         type="password"
       />
-     
+      <input
+        name="name"
+        className="w-20 h-14 border-2 p-2.5 border-amber-50"
+        type="name"
+      />
       <button  disabled={isLoading}>
         {isLoading ? "Logging in..." : "Login"}
       </button>
